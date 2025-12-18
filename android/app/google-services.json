@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "215352260050",
+    "project_id": "ynov-rn-e18ad",
+    "storage_bucket": "ynov-rn-e18ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215352260050:android:4d79362ffbe3715214840b",
+        "android_client_info": {
+          "package_name": "fr.aleygues.rn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx9hhRmkj6An7oq4lmLRbcIsTBiDJQUbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215352260050:android:252a92b3436f8b5814840b",
+        "android_client_info": {
+          "package_name": "fr.aleygues.rntest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx9hhRmkj6An7oq4lmLRbcIsTBiDJQUbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

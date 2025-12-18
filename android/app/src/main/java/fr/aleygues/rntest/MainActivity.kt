@@ -1,4 +1,4 @@
-package com.leboncoin
+package fr.aleygues.rntest
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

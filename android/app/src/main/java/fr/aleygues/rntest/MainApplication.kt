@@ -1,4 +1,4 @@
-package com.leboncoin
+package fr.aleygues.rntest
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -3,10 +3,12 @@ import { HomeTabScreen } from './tabs/HomeTab';
 import { MyAdsTabScreen } from './tabs/MyAdsTab';
 import Icon from 'react-native-vector-icons/Feather';
 import { colors } from '../../common';
+import { SettingsTabScreen } from './tabs/SettingsTab';
 
 export type TabsParamList = {
   HomeTab: {};
   MyAdsTab: {};
+  SettingsTab: {};
 };
 
 const Tab = createBottomTabNavigator<TabsParamList>();
@@ -54,6 +56,16 @@ export function TabsScreen() {
           title: 'Mes annonces',
           tabBarIcon: ({ color }) => (
             <Icon name="list" size={24} color={color} />
+          ),
+        }}
+      />
+      <Tab.Screen
+        name="SettingsTab"
+        component={SettingsTabScreen}
+        options={{
+          title: 'Paramètres',
+          tabBarIcon: ({ color }) => (
+            <Icon name="settings" size={24} color={color} />
           ),
         }}
       />

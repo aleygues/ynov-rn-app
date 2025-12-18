@@ -4,6 +4,13 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { TabsScreen } from './src/screens/Tabs';
 import { AdScreen } from './src/screens/Ad';
 import { CreateAdScreen } from './src/screens/CreateAd';
+import { Alert } from 'react-native';
+import messaging from '@react-native-firebase/messaging';
+
+// Register background handler
+messaging().setBackgroundMessageHandler(async remoteMessage => {
+  console.log('Message handled in the background!', remoteMessage);
+});
 
 export type StackParamList = {
   Ad: { adId: number };
@@ -37,6 +44,14 @@ function RootStack() {
 }
 
 export default function App() {
+  React.useEffect(() => {
+    const unsubscribe = messaging().onMessage(async remoteMessage => {
+      Alert.alert('A new FCM message arrived!', JSON.stringify(remoteMessage));
+    });
+
+    return unsubscribe;
+  }, []);
+
   return (
     <NavigationContainer>
       <RootStack />
